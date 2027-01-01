@@ -1,0 +1,7 @@
+# build output
+dist/
+__pycache__/
+# local copies and earlier drafts, kept off GitHub
+simple/
+kerala-explore.html
+kerala-trip-plan.html
